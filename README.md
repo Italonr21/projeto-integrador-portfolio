@@ -1,2 +1,3 @@
-# projeto-integrador-portfolio
+# Projeto Integrador Final — Portfólio Git e GitHub
 
+Repositório desenvolvido como entrega final do curso de Git e GitHub, aplicando fluxo colaborativo em dupla com branches paralelas, Conventional Commits, Issues rastreáveis via Pull Requests e publicação estática com GitHub Pages.

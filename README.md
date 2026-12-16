@@ -7,3 +7,5 @@ Repositório desenvolvido como entrega final do curso de Git e GitHub, aplicando
 ## Estrutura do Repositório
 
 ## Site Publicado (GitHub Pages)
+
+## Integrantes da Dupla(Italo Nunes Ribeiro e Roger Moisés Alegreti)

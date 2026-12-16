@@ -2,12 +2,17 @@
 
 ## 1. Três conceitos de alta complexidade aprendidos
 
-1. **Integração entre Branches e Pull Requests:** Compreender como isolar entregas em branches paralelas (`feat/`, `docs/`) e rever as alterações antes de as incorporar na `main` sem sobrescrever o trabalho do colega.
-2. **Rastreabilidade entre Issues e Pull Requests:** Vincular tarefas abertas na aba Issues aos Pull Requests através de palavras-chave (`Closes #1`), automatizando o encerramento das demandas e mantendo histórico auditável.
-3. **Inspeção e Reversão de Histórico (`git log`, `git restore` e `git revert`):** Diferenciar o descarte de alterações locais ainda não commitadas da criação de commits seguros de reversão que preservam o histórico compartilhado da dupla.
+1. **Merge de Branches e Pull Requests:** Isolar entregas em branches (`feat/`, `docs/`) e integrar na `main` sem sobrescrever alterações da dupla.
+2. **Rastreabilidade entre Issues e PRs:** Vincular tarefas aos Pull Requests via `Closes #N` para fechar demandas automaticamente no histórico.
+3. **Controle de Histórico (`git log`, `git restore`, `git revert`):** Desfazer alterações locais antes do commit ou reverter commits públicos sem apagar o histórico compartilhado.
 
 ## 2. Três funcionalidades de aplicação imediata na rotina técnica
 
-1. **Conventional Commits (`feat:`, `fix:`, `docs:`, `style:`):** Padronizar mensagens curtas e descritivas facilita localizar rapidamente em que commit uma alteração foi feita em projetos académicos e de software.
-2. **Fluxo de Branches por Tarefa:** Criar uma branch dedicada para cada alteração evita que testes ou ficheiros incompletos quebrem a versão estável do projeto.
-3. **Publicação Estática com GitHub Pages:** Hospedar páginas e protótipos web diretamente a partir do repositório agiliza entregas e demonstrações sem depender de servidores externos.
+1. **Conventional Commits (`feat:`, `fix:`, `docs:`, `style:`):** Padronizar mensagens curtas para rastrear alterações rapidamente em projetos acadêmicos e de código.
+2. **Branches por Tarefa:** Separar cada funcionalidade ou ajuste em uma branch própria para manter a `main` sempre estável.
+3. **GitHub Pages:** Publicar páginas estáticas direto do repositório para validar e apresentar protótipos sem configurar servidor externo.
+
+## 3. Dúvidas e pontos para aprofundamento futuro
+
+- Como configurar GitHub Actions (CI/CD) para validar arquivos automaticamente antes do merge.
+- Quando usar `git rebase` em vez de `git merge` para manter o histórico linear em equipes maiores.
